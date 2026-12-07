@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Raphael's Bakery &amp; Patisserie · Cockfosters (Homepage preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#fbf6ee; --sand:#f1e6d3; --brown:#3b2a1e; --brown-2:#5b4433;
+    --olive:#6b7a3a; --gold:#c8913f; --ink:#2a2018; --muted:#7a6a5c; --white:#fff;
+    --r:18px; --shadow:0 10px 30px rgba(59,42,30,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;font-size:17px}
+  h1,h2,h3{font-family:Fraunces,Georgia,serif;color:var(--brown);line-height:1.15}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+
+  /* preview banner */
+  .preview{background:var(--brown);color:#f7ecdc;font-size:13.5px;text-align:center;padding:9px 14px}
+  .preview strong{color:#fff}
+
+  /* nav */
+  header.nav{position:sticky;top:0;z-index:20;background:rgba(251,246,238,.94);backdrop-filter:blur(8px);border-bottom:1px solid #eadfcd}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+  .logo{font-family:Fraunces,serif;font-weight:700;font-size:21px;color:var(--brown);text-decoration:none;letter-spacing:.2px}
+  .logo span{display:block;font-family:Inter;font-weight:500;font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:var(--olive)}
+  .nav ul{display:flex;gap:26px;list-style:none;font-size:15px;font-weight:500}
+  .nav ul a{text-decoration:none;color:var(--brown-2)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px;border:0;cursor:pointer;transition:transform .15s, box-shadow .15s}
+  .btn:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+  .btn-main{background:var(--olive);color:#fff}
+  .btn-ghost{background:transparent;color:var(--brown);border:1.5px solid var(--brown)}
+  .nav .btn{padding:10px 18px;font-size:14.5px}
+
+  /* hero */
+  .hero{padding:64px 0 56px;background:
+      radial-gradient(1200px 400px at 85% -10%, #f3dfbf 0%, transparent 60%),
+      radial-gradient(700px 300px at -10% 110%, #e9eed9 0%, transparent 60%)}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .eyebrow{display:inline-block;font-size:12.5px;letter-spacing:2.2px;text-transform:uppercase;color:var(--olive);font-weight:600;margin-bottom:14px}
+  .hero h1{font-size:clamp(36px,5.2vw,60px);margin-bottom:18px}
+  .hero p.lead{font-size:19px;color:var(--brown-2);max-width:540px;margin-bottom:26px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+  .proof{display:flex;align-items:center;gap:12px;font-size:15px;color:var(--muted)}
+  .stars{color:var(--gold);letter-spacing:2px;font-size:18px}
+  .proof b{color:var(--brown)}
+  .hero-card{background:var(--white);border-radius:24px;box-shadow:var(--shadow);padding:28px;position:relative;overflow:hidden}
+  .hero-card .art{height:230px;border-radius:16px;background:
+      radial-gradient(circle at 30% 35%, #e9c48a 0 18%, transparent 19%),
+      radial-gradient(circle at 62% 55%, #d9a45c 0 20%, transparent 21%),
+      radial-gradient(circle at 40% 72%, #f0d6a8 0 14%, transparent 15%),
+      linear-gradient(135deg,#f6e7cf,#ead2ad);display:flex;align-items:flex-end;padding:14px}
+  .hero-card .art small{background:rgba(255,255,255,.85);border-radius:999px;padding:5px 12px;font-size:12px;color:var(--muted)}
+  .today{margin-top:18px;display:flex;justify-content:space-between;align-items:center;font-size:15px}
+  .today .open{color:var(--olive);font-weight:600}
+
+  /* sections */
+  section{padding:72px 0}
+  .head{max-width:640px;margin-bottom:34px}
+  .head h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:10px}
+  .head p{color:var(--muted)}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card{background:var(--white);border-radius:var(--r);padding:26px;box-shadow:0 4px 14px rgba(59,42,30,.06)}
+  .icon{width:48px;height:48px;border-radius:14px;background:var(--sand);display:grid;place-items:center;margin-bottom:16px}
+  .card h3{font-size:21px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15.5px}
+
+  .band{background:var(--sand)}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .ph{aspect-ratio:4/3;border-radius:16px;display:flex;align-items:flex-end;padding:12px;font-size:13px;color:var(--brown-2)}
+  .ph span{background:rgba(255,255,255,.85);border-radius:999px;padding:4px 11px}
+  .p1{background:linear-gradient(135deg,#f2dcb6,#d9a964)}
+  .p2{background:linear-gradient(135deg,#efe6c9,#b9c27f)}
+  .p3{background:linear-gradient(135deg,#f6e2d0,#d79f7c)}
+  .p4{background:linear-gradient(135deg,#f3e8d6,#cfa977)}
+  .p5{background:linear-gradient(135deg,#efe1c2,#c99a52)}
+  .p6{background:linear-gradient(135deg,#f5ead8,#a9b37a)}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  table.hours{width:100%;border-collapse:collapse;font-size:16px}
+  table.hours td{padding:11px 0;border-bottom:1px solid #eadfcd}
+  table.hours td:last-child{text-align:right;font-weight:500}
+  table.hours tr.closed td:last-child{color:var(--muted)}
+  .addr{font-size:17px;margin:6px 0 20px}
+  .mapbox{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);background:#e8dfcf;min-height:320px}
+  .mapbox iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
+
+  .order{background:var(--brown);color:#f7ecdc;border-radius:28px;padding:48px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+  .order h2{color:#fff;font-size:clamp(28px,3.4vw,38px);margin-bottom:12px}
+  .order p{color:#e8d9c4}
+  form{background:#fff;border-radius:20px;padding:24px;display:grid;gap:12px;color:var(--ink)}
+  label{font-size:13.5px;font-weight:600;color:var(--brown-2)}
+  input,select,textarea{width:100%;padding:12px 14px;border:1.5px solid #e3d6c2;border-radius:12px;font:inherit;font-size:15.5px;background:#fffdf9}
+  textarea{min-height:84px;resize:vertical}
+  .note{font-size:12.5px;color:var(--muted)}
+  .done{display:none;background:#eef3e3;color:#3e4a1d;padding:12px 14px;border-radius:12px;font-size:14.5px}
+
+  footer{padding:40px 0 110px;color:var(--muted);font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid #eadfcd;padding-top:26px}
+
+  /* sticky mobile bar */
+  .mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(251,246,238,.97);border-top:1px solid #eadfcd;gap:10px}
+  .mbar .btn{flex:1;padding:14px 10px}
+
+  @media (max-width:860px){
+    .nav ul{display:none}
+    .hero{padding:40px 0}
+    .hero .wrap,.visit,.order{grid-template-columns:1fr}
+    .grid3,.gallery{grid-template-columns:1fr 1fr}
+    .order{padding:30px 22px}
+    .mbar{display:flex}
+    .cta .btn{flex:1}
+  }
+  @media (max-width:520px){
+    .grid3{grid-template-columns:1fr}
+    section{padding:54px 0}
+  }
+</style>
+</head>
+<body>
+
+<div class="preview"><strong>Homepage preview</strong> designed by Northline Web Studios for Raphael's Bakery &amp; Patisserie. This is not the official website. Final version would use your own photos and menu.</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top">Raphael's<span>Bakery &amp; Patisserie</span></a>
+    <ul>
+      <li><a href="#bake">What we bake</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#visit">Visit us</a></li>
+      <li><a href="#order">Cakes to order</a></li>
+    </ul>
+    <a class="btn btn-main" href="tel:+442084499595">Call 020 8449 9595</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Cockfosters · By the station</span>
+        <h1>Authentic Cypriot bakery &amp; patisserie in Cockfosters</h1>
+        <p class="lead">Fresh bread, pastries and cakes baked the Cypriot way, right by Cockfosters station. Pop in, or call ahead to order.</p>
+        <div class="cta">
+          <a class="btn btn-main" href="#order">Order a cake</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Raphael%27s+Bakery+%26+Patisserie&query_place_id=ChIJA-juRzAYdkgRweEAsL1Ml8o" target="_blank" rel="noopener">Get directions</a>
+        </div>
+        <div class="proof"><span class="stars">★★★★★</span><span><b>4.7 on Google</b> from 229 reviews</span></div>
+      </div>
+      <div class="hero-card">
+        <div class="art"><small>Your photo of the counter goes here</small></div>
+        <div class="today"><span>4 Station Parade, EN4 0DL</span><span class="open" id="todayHours">Open today</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="bake">
+    <div class="wrap">
+      <div class="head">
+        <h2>What we bake</h2>
+        <p>Three things people come back for. (Sample layout: we'd fill this with your real menu and prices.)</p>
+      </div>
+      <div class="grid3">
+        <div class="card">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6b7a3a" stroke-width="1.8"><path d="M4 13c0-5 4-8 8-8s8 3 8 8v5H4z"/><path d="M8 9c1 1 1 3 0 4M12 8c1 1.5 1 3.5 0 5M16 9c1 1 1 3 0 4"/></svg></div>
+          <h3>Fresh bread</h3>
+          <p>Baked every morning. Perfect for breakfast, sandwiches and the family table.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6b7a3a" stroke-width="1.8"><path d="M3 15l9-9 9 9-9 4z"/><path d="M7 13l5 2 5-2"/></svg></div>
+          <h3>Cypriot pastries</h3>
+          <p>Sweet and savoury pastries made with traditional recipes.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6b7a3a" stroke-width="1.8"><rect x="4" y="11" width="16" height="8" rx="2"/><path d="M6 11V9a6 6 0 0 1 12 0v2M12 3v2"/></svg></div>
+          <h3>Celebration cakes</h3>
+          <p>Birthdays, christenings and special days. Order ahead and collect in store.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="band">
+    <div class="wrap">
+      <div class="head">
+        <h2>Fresh from our ovens</h2>
+        <p>Your best product photos would go here, in a clean grid that looks great on phones.</p>
+      </div>
+      <div class="gallery">
+        <div class="ph p1"><span>Bread</span></div>
+        <div class="ph p2"><span>Savoury pastries</span></div>
+        <div class="ph p3"><span>Sweet treats</span></div>
+        <div class="ph p4"><span>Celebration cakes</span></div>
+        <div class="ph p5"><span>Breakfast &amp; coffee</span></div>
+        <div class="ph p6"><span>The shop</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap visit">
+      <div>
+        <div class="head" style="margin-bottom:18px">
+          <h2>Visit us</h2>
+        </div>
+        <p class="addr">4 Station Parade, Cockfosters Road<br>Barnet EN4 0DL</p>
+        <table class="hours" aria-label="Opening hours">
+          <tr class="closed"><td>Monday</td><td>Closed</td></tr>
+          <tr><td>Tuesday</td><td>8:30am – 4pm</td></tr>
+          <tr><td>Wednesday</td><td>8:30am – 4pm</td></tr>
+          <tr><td>Thursday</td><td>8:30am – 4pm</td></tr>
+          <tr><td>Friday</td><td>8:30am – 4pm</td></tr>
+          <tr><td>Saturday</td><td>8:30am – 5pm</td></tr>
+          <tr><td>Sunday</td><td>10am – 4pm</td></tr>
+        </table>
+        <p class="note" style="margin-top:10px">Hours as listed on Google. Please confirm before publishing.</p>
+        <div class="cta" style="margin-top:22px">
+          <a class="btn btn-main" href="tel:+442084499595">Call the shop</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Raphael%27s+Bakery+%26+Patisserie&query_place_id=ChIJA-juRzAYdkgRweEAsL1Ml8o" target="_blank" rel="noopener">Open in Google Maps</a>
+        </div>
+      </div>
+      <div class="mapbox">
+        <iframe title="Map to Raphael's Bakery" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Raphael%27s%20Bakery%20%26%20Patisserie%2C%204%20Station%20Parade%2C%20EN4%200DL&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section id="order">
+    <div class="wrap">
+      <div class="order">
+        <div>
+          <h2>Order a celebration cake</h2>
+          <p>Tell us the date, the occasion and how many people. We'll get back to you to confirm the details and price.</p>
+          <p style="margin-top:16px">Prefer to talk? Call <a href="tel:+442084499595" style="color:#fff;font-weight:600">020 8449 9595</a></p>
+        </div>
+        <form id="cakeForm" onsubmit="event.preventDefault();document.getElementById('done').style.display='block';this.querySelector('button').disabled=true;">
+          <div><label for="n">Your name</label><input id="n" required></div>
+          <div><label for="p">Phone</label><input id="p" type="tel" required></div>
+          <div><label for="d">Date needed</label><input id="d" type="date" required></div>
+          <div><label for="m">What would you like?</label><textarea id="m" placeholder="e.g. birthday cake for 20 people"></textarea></div>
+          <button class="btn btn-main" type="submit">Send cake request</button>
+          <div class="done" id="done">Preview only: in the live site this request would go straight to your email or WhatsApp.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Raphael's Bakery &amp; Patisserie · 4 Station Parade, Cockfosters, EN4 0DL · 020 8449 9595</span>
+    <span>Preview by <a href="https://northlinewebstudios.com">Northline Web Studios</a></span>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-main" href="tel:+442084499595">Call</a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Raphael%27s+Bakery+%26+Patisserie&query_place_id=ChIJA-juRzAYdkgRweEAsL1Ml8o" target="_blank" rel="noopener">Directions</a>
+</div>
+
+<script>
+  // show today's hours from the real Google hours
+  (function(){
+    var h={0:'10am – 4pm',1:null,2:'8:30am – 4pm',3:'8:30am – 4pm',4:'8:30am – 4pm',5:'8:30am – 4pm',6:'8:30am – 5pm'};
+    var now=new Date(new Date().toLocaleString('en-GB',{timeZone:'Europe/London'}));
+    var t=h[now.getDay()], el=document.getElementById('todayHours');
+    el.textContent = t ? 'Open today ' + t : 'Closed today';
+    if(!t) el.style.color='#7a6a5c';
+  })();
+</script>
+</body>
+</html>
