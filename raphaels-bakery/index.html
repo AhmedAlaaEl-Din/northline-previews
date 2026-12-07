@@ -35,6 +35,7 @@ img{display:block;max-width:100%}
 /* preview notice */
 .notice{position:relative;z-index:60;background:#0d0906;color:#d9c8ae;font-size:12.5px;text-align:center;padding:8px 16px;letter-spacing:.2px}
 .notice b{color:var(--gold-2);font-weight:600}
+.notice .short{display:none}
 
 /* nav */
 .nav{position:fixed;left:0;right:0;top:34px;z-index:50;transition:all .35s}
@@ -199,13 +200,14 @@ footer ul a:hover{color:var(--gold-2)}
   .fgrid{grid-template-columns:1fr 1fr}
   .gscore{grid-template-columns:1fr;text-align:center;padding:32px 24px}
   .progress{display:none}
-  .mbar{display:flex}
-  footer{padding-bottom:70px}
+  .mbar{display:flex;left:12px;right:12px;bottom:calc(64px + env(safe-area-inset-bottom));padding:8px;border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+  footer{padding-bottom:150px}
+  .notice .long{display:none}.notice .short{display:inline}
   section.pad{padding:80px 0}
 }
 @media (max-width:560px){
   .notice{font-size:11.5px}
-  .copy{bottom:calc(12vh + 64px)}
+  .copy{bottom:calc(12vh + 110px)}
   .nav .btn{display:none}
   .strip .wrap{grid-template-columns:1fr}
   .strip div.f{border-right:0}
@@ -224,7 +226,7 @@ footer ul a:hover{color:var(--gold-2)}
 </head>
 <body>
 
-<div class="notice"><b>Homepage preview</b> designed by Northline Web Studios for Raphael's Bakery &amp; Patisserie · Not the official website · Photos are sample stock images and would be replaced with your own</div>
+<div class="notice"><b>Homepage preview</b> <span class="long">designed by Northline Web Studios for Raphael's Bakery &amp; Patisserie · Not the official website · Photos are sample stock images and would be replaced with your own</span><span class="short">by Northline Web Studios · Not the official site · Sample photos</span></div>
 
 <header class="nav" id="nav">
   <div class="wrap">
@@ -485,7 +487,8 @@ footer ul a:hover{color:var(--gold-2)}
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var nav=document.getElementById('nav'), note=document.querySelector('.notice');
   function navTop(){ nav.style.top = window.scrollY>40 ? '0px' : note.offsetHeight+'px'; }
-  window.addEventListener('resize',navTop);
+  window.addEventListener('resize',navTop); window.addEventListener('load',navTop);
+  if(document.fonts) document.fonts.ready.then(navTop);
   var cine=document.getElementById('cine'), frames=[].slice.call(cine.querySelectorAll('.frame')),
       lines=[].slice.call(cine.querySelectorAll('.line')), dots=[].slice.call(cine.querySelectorAll('.progress i')),
       hint=document.getElementById('hint'), N=frames.length, cur=0;
